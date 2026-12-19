@@ -14,5 +14,3 @@ You may not, without written permission from Zykos:
 
 Bedrocky contains no files of Minecraft Bedrock Edition. Third-party notices: META-INF/orevista/THIRD_PARTY.txt.
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
-
-Additional credit: Kirbit.
