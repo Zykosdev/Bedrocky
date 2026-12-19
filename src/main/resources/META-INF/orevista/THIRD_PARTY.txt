@@ -1,0 +1,11 @@
+Bedrocky - notices
+
+Minecraft is a trademark of Mojang AB. Bedrocky is not an official Minecraft product and is not approved by or
+associated with Mojang or Microsoft. Bedrocky does not include any Minecraft Bedrock Edition files: when Bedrock is
+installed on the same computer, it reads some of its interface files from there, on that computer only.
+Mods' settings screens open through Mod Menu when Mod Menu is installed.
+
+Mercado (store) button art (assets/orevista/mercado/*.gif): made for Bedrocky by a friend of Zykos and used with
+its author's permission. All rights reserved by its author.
+
+Additional credit: Kirbit.

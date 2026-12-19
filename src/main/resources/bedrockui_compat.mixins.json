@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.bedrockui.menu.mixin.compat",
+  "plugin": "dev.bedrockui.menu.mixin.compat.ZCompatPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SpatialHookMixin",
+    "ShoulderIrisMixin",
+    "VCraftChatMixin",
+    "VCraftChatGlideMixin",
+    "HotbarSpriteMixin",
+    "ChatInputScaleMixin",
+    "HudShiftMixin",
+    "PackToastDedupeMixin",
+    "PackReloadFrameMixin",
+    "DeathHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

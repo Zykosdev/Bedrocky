@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "orevista",
+  "version": "1.31.80+26.3",
+  "name": "Bedrocky",
+  "description": "Bedrock Edition style menus for Minecraft Java: title screen, pause, worlds, settings, inventory, tables and containers, with live previews of every option.",
+  "authors": [
+    "Zykos",
+    "Kirbit"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.bedrockui.BedrockUiClient",
+      "dev.bedrockui.menu.MenuClient"
+    ],
+    "modmenu": [
+      "dev.bedrockui.BpModMenu"
+    ],
+    "main": [
+      "dev.bedrockui.net.OrevistaNet"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "bedrockui.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "bedrockui_menu.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "bedrockui_compat.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cloth-config": "*",
+    "modmenu": "*",
+    "last-world-panorama": "*",
+    "hotwire": "*",
+    "spatial_gui": "*"
+  },
+  "icon": "assets/orevista/icon.png",
+  "provides": [
+    "bedrockui"
+  ]
+}

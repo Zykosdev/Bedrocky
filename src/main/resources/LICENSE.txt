@@ -1,0 +1,18 @@
+Bedrocky - Copyright (c) 2026 Zykos (ZykosTech). All Rights Reserved.
+
+Bedrocky (internal id: orevista), including its code, translations and design, is the property of Zykos.
+
+You may:
+  - download Bedrocky from its official Modrinth page and use it in your own game;
+  - include it in modpacks published on Modrinth that download it from Modrinth;
+  - make and share videos, screenshots and streams that show it.
+
+You may not, without written permission from Zykos:
+  - re-upload, mirror or redistribute the mod files anywhere else;
+  - sell it or put it behind a paywall;
+  - copy, modify or reuse its code or assets in other projects.
+
+Bedrocky contains no files of Minecraft Bedrock Edition. Third-party notices: META-INF/orevista/THIRD_PARTY.txt.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+Additional credit: Kirbit.

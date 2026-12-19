@@ -1,0 +1,32 @@
+{
+  "ui.toast": {
+    "sounds": [
+      "minecraft:ui/toast/in"
+    ]
+  },
+  "ui.toast_recipe_in": {
+    "sounds": [
+      "minecraft:ui/toast/in"
+    ]
+  },
+  "ui.toast_recipe_out": {
+    "sounds": [
+      "minecraft:ui/toast/out"
+    ]
+  },
+  "ui.hardcore": {
+    "sounds": [
+      "orevista:ui/hardcore"
+    ]
+  },
+  "ui.screenshot": {
+    "sounds": [
+      "orevista:ui/screenshot"
+    ]
+  },
+  "ui.screenshot_toast": {
+    "sounds": [
+      "orevista:ui/screenshot_toast"
+    ]
+  }
+}
